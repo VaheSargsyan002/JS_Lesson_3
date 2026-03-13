@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Lesson 3</title>
+</head>
+<body>
+    <h1>Counter and Form Validation </h1>
+    <h2>Counter</h2>
+    <p>Current count: <span id="count">0</span></p>
+    <div>
+        <button id="increment">Increment</button>
+        <button id="reset">Reset</button>
+    </div>
+    <hr>
+
+    <h1>User Form</h1>
+  <form id="js-form" novalidate>
+    <label for="name">Name:</label>
+    <input type="text" id="name" placeholder="Username (3+ characters)">
+    <br><br>
+    <div id="error-msg"></div>
+    <input type="submit">
+    <div id="success-msg"></div>
+  </form>
+    <script type="module" src="main.js"></script>
+</body>
+</html>
